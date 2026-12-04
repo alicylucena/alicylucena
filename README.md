@@ -11,9 +11,11 @@
 
 ### 💬 Sobre Mim 
 
-Sou estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE) e tenho grande interesse nas áreas de **Full Stack e Cibersegurança**. No desenvolvimento, possuo maior afinidade e prática no **Front-end** (HTML e CSS, com base em C e Python), mas atualmente venho me dedicando a expandir meus conhecimentos no **Back-end** para uma atuação mais completa.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) no Instituto Federal de Pernambuco (IFPE), focada em promover soluções digitais e dedicada a construir uma base técnica sólida na área de tecnologia.
 
-Paralelamente, estou iniciando minha jornada em **Cibersegurança** buscando construir bases sólidas em defesa e proteção de sistemas.
+Atualmente, exploro diferentes frentes da computação para compreender o funcionamento dos sistemas de ponta a ponta — desde a lógica de programação e estruturação de software (com Python e C) até o desenvolvimento de interfaces Web (HTML, CSS, JavaScript e Figma) e os fundamentos de Redes de Computadores e Segurança da Informação.
+
+Estou aberta a novos desafios de aprendizado e oportunidades de estágio na área de TI, onde eu possa aplicar meus conhecimentos e ganhar experiência prática.
 
 <br>
 
